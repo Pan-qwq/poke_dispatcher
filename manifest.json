@@ -1,0 +1,23 @@
+{
+    "name": "poke_dispatcher",
+    "display_name": "戳一戳调度器",
+    "version": "1.0.0",
+    "description": "将戳一戳通知转为标准消息流入消息流，使AI能感知并回应戳一戳，支持配置是否替换QQ自定义文案",
+    "author": "MoFox Team",
+    "license": "GPL-3.0",
+    "categories": ["chat"],
+    "tags": ["poke", "notice", "dispatcher", "message-convert"],
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "event_handler",
+            "component_name": "poke_dispatcher",
+            "dependencies": []
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.1.0"
+}
